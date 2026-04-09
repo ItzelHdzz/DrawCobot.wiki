@@ -20,3 +20,9 @@ Existen cuatro modos principales:
 * _hand guiding:_ Guia manual
 
 **Ejemplos de cobots:**
+
+| Concepto     | Descripción       | Observaciones      |
+|------------- |-------------------|--------------------|
+| << Nombre >> | << Descripción >> | << Observaciones >>|
+| << Nombre >> | << Descripción >> | << Observaciones >>|
+| << Nombre >> | << Descripción >> | << Observaciones >>|
