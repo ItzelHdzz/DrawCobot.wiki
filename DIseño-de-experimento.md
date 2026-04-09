@@ -66,7 +66,7 @@ while x != "q":
         altura += 1
     x = input()
 ```
-***Lectura del gcode y movimiento*
+***Lectura del gcode y movimiento**
 ```python
 SCALE = 1.0  # puedes bajarlo a 0.5 si quieres evitar choques
 
@@ -104,3 +104,20 @@ with open('mike_0001.ngc') as gcode:
 sube herramienta 
 movimiento lateral seguro 
 y regresa a Home 
+
+### Evidencias 
+
+**Foto del resultado del robot**
+<!-- Figura 4 -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/20d51d4e-2d7c-47b0-ba84-ff02de562302" width="350">
+</p>
+<!-- Video xd -->
+
+# Dibujo con tres colores 
+
+<!-- Figura 5 -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ef65305b-3a4c-460b-87d9-15e4da4be904" width="350">
+</p>
+
