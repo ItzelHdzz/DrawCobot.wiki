@@ -13,8 +13,8 @@ En la primera parte de la actividad se selecciona una imagen para que el robot p
 Para la generación de la trayectoria se utiliza _Inkscape_. A la imagen seleccionada se le aplica una detección de bordes, como se muestra en la Figura 3. Posteriormente, se añaden los puntos de orientación necesarios para definir el recorrido del robot. Finalmente, se genera el archivo en formato `.ngc`, el cual contiene la trayectoria en código G.
 
 <p align="center">
-  <a href="https://github.com/ItzelHdzz/DrawCobot/blob/e85867fba7b07b150ab5dec199bc46250db2f749/demo_gcode.py">
-    <img src="https://img.shields.io/badge/Visualizar-Trayectoria-blue?style=for-the-badge">
+  <a href="https://github.com/ItzelHdzz/DrawCobot/blob/e85867fba7b07b150ab5dec199bc46250db2f749/mike_0001.ngc">
+    <img src="https://img.shields.io/badge/Archivo.ngc-blue?style=for-the-badge">
   </a>
 </p>
 
