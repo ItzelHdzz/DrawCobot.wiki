@@ -5,12 +5,19 @@ Para la realización de este experimento se utiliza un robot Lite 6, el cual se 
 # Dibujo con un color 
 
 En la primera parte de la actividad se selecciona una imagen para que el robot pueda reproducirla mediante un dibujo, como se observa en la Figura 2.
-
-![mike](https://github.com/user-attachments/assets/ec3b41cb-f2be-48f7-9e84-f0647ddc202d)
+<!-- Figura 3 -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ec3b41cb-f2be-48f7-9e84-f0647ddc202d" width="350">
+</p>
 
 ### Generación de la trayectoria 
 
 Para la generación de la trayectoria se utiliza _Inkscape_. A la imagen seleccionada se le aplica una detección de bordes, como se muestra en la Figura 3. Posteriormente, se añaden los puntos de orientación necesarios para definir el recorrido del robot. Finalmente, se genera el archivo en formato `.ngc`, el cual contiene la trayectoria en código G.
+
+<!-- Figura 3 -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/42d6ff46-aea7-4825-b4c1-df694db3b336" width="350">
+</p>
 
 <p align="center">
   <a href="https://github.com/ItzelHdzz/DrawCobot/blob/e85867fba7b07b150ab5dec199bc46250db2f749/mike_0001.ngc">
@@ -18,9 +25,82 @@ Para la generación de la trayectoria se utiliza _Inkscape_. A la imagen selecci
   </a>
 </p>
 
-<!-- Figura 3 -->
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/42d6ff46-aea7-4825-b4c1-df694db3b336" width="350">
-</p>
+### Código 
+Con la trayectoria en código G podemos continuar con el código desglosado en las siguientes secciones:
 
+**Configuración IP**
+Donde realizamos una si..
 
+**Sistema de referencia**
+```python
+   BASE_X = 150
+   BASE_Y = 320
+   BASE_Z = 150
+```
+
+**Inicialización**
+
+Posición inicial segura 
+
+```python
+arm.set_position(x=BASE_X, y=BASE_Y, z=BASE_Z + 50,
+                 roll=180, pitch=0, yaw=0, speed=100, wait=True)
+
+print(arm.get_position(), arm.get_position(is_radian=True))
+```
+
+**Inicio manual**
+
+Ajuste manual de altura
+
+```python
+while x != "q":
+    if x == "a":
+        arm.set_position(
+            x=BASE_X,
+            y=BASE_Y,
+            z=BASE_Z - altura,
+            roll=180, pitch=0, yaw=0,
+            speed=100, wait=True
+        )
+        altura += 1
+    x = input()
+```
+***Lectura del gcode y movimiento*
+```python
+SCALE = 1.0  # puedes bajarlo a 0.5 si quieres evitar choques
+
+with open('mike_0001.ngc') as gcode:
+    for line in gcode:
+        line = line.strip()
+        coord = re.findall(r'[XY].?\d+.\d+', line)
+
+        if coord:
+            xx = float(coord[0].split('X')[1])
+            yy = float(coord[1].split('Y')[1])
+
+            # Transformación a tu nuevo sistema
+            x_pos = BASE_X - (xx * SCALE)
+            y_pos = BASE_Y - (yy * SCALE)
+
+            # SIN desnivel (mesa plana)
+            z_pos = BASE_Z - altura
+
+            arm.set_position(
+                x=x_pos,
+                y=y_pos,
+                z=z_pos,
+                roll=180, pitch=0, yaw=0,
+                speed=100, wait=True
+            )
+
+            cont += 1
+
+            if cont % 100 == 0:
+                print(str(cont) + " lines. Lines to finish " + str(lines - cont) + "\r")
+```
+**Finalización segura**
+
+sube herramienta 
+movimiento lateral seguro 
+y regresa a Home 
