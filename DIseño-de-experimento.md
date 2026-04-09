@@ -155,3 +155,108 @@ Se escogió una imagen con 3 colores
     <img src="https://img.shields.io/badge/Archivo.ngc-blue?style=for-the-badge">
   </a>
 </p>
+
+### Código 
+
+**Configuración IP**
+
+**Sistema de referencia**
+```python
+BASE_X = 130
+BASE_Y = 320
+BASE_Z = 115
+```
+**Inicialización**
+
+Posición inicial segura
+```python 
+arm.set_position(x=BASE_X, y=BASE_Y, z=BASE_Z + 50,
+                 roll=180, pitch=0, yaw=0, speed=100, wait=True)
+
+print(arm.get_position(), arm.get_position(is_radian=True))
+```
+
+**Ejecución de la trayectoria y calibración**
+```python
+for rep in range(3):
+    print(f"\n--- Archivo {rep+1}/3 ---")
+
+    archivo = input("Ingresa el nombre del archivo .ngc: ")
+
+    cont = 0
+
+    with open(archivo, 'r') as fp:
+        lines = sum(1 for line in fp)
+        print('Total Number of lines:', lines)
+
+    # Posición inicial antes de calibrar
+    arm.set_position(x=BASE_X, y=BASE_Y, z=BASE_Z,
+                     roll=180, pitch=0, yaw=0, speed=100, wait=True)
+
+    # CALIBRACIÓN DE ALTURA
+    altura = 1
+    x = 's'
+
+    print("Presiona 'a' para bajar el lápiz, 'q' para continuar")
+
+    while x != "q":
+        if x == "a":
+            arm.set_position(
+                x=BASE_X,
+                y=BASE_Y,
+                z=BASE_Z - altura,
+                roll=180, pitch=0, yaw=0,
+                speed=100, wait=True
+            )
+            altura += 1
+        x = input()
+
+    # Ejecutar G-code
+    with open(archivo) as gcode:
+        for line in gcode:
+            line = line.strip()
+            coord = re.findall(r'[XY].?\d+.\d+', line)
+
+            if coord:
+                xx = float(coord[0].split('X')[1])
+                yy = float(coord[1].split('Y')[1])
+
+                x_pos = BASE_X - (xx * SCALE)
+                y_pos = BASE_Y - (yy * SCALE)
+
+                z_pos = BASE_Z - altura
+
+                arm.set_position(
+                    x=x_pos,
+                    y=y_pos,
+                    z=z_pos,
+                    roll=180, pitch=0, yaw=0,
+                    speed=100, wait=True
+                )
+
+                cont += 1
+
+                if cont % 100 == 0:
+                    print(str(cont) + " lines. Lines to finish " + str(lines - cont) + "\r")
+
+    # Subir herramienta al terminar cada archivo
+    arm.set_position(
+        x=BASE_X,
+        y=BASE_Y,
+        z=BASE_Z + 50,
+        roll=180, pitch=0, yaw=0,
+        speed=100, wait=True
+    )
+
+    time.sleep(1)
+```
+**Finalización segura**
+Sube herramienta 
+y regresa a home
+
+### Evidencia 
+si
+<!-- Figura 8 -->
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9e126246-514d-49e3-a396-127ab5d1c8ed" width="350">
+</p>
