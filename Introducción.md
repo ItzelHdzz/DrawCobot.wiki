@@ -21,8 +21,8 @@ Existen cuatro modos principales:
 
 **Ejemplos de cobots:**
 
-| Concepto     | Descripción       | Observaciones      |
+|    Modelo    | Herramientas      | Modos de operación |
 |------------- |-------------------|--------------------|
-| << Nombre >> | << Descripción >> | << Observaciones >>|
+| Universal Robots UR3e/UR5e | << Descripción >> | << Observaciones >>|
 | << Nombre >> | << Descripción >> | << Observaciones >>|
 | << Nombre >> | << Descripción >> | << Observaciones >>|
