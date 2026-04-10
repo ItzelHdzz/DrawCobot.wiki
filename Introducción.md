@@ -23,6 +23,6 @@ Existen cuatro modos principales:
 
 |    Modelo    | Herramientas      | Modos de operación |
 |------------- |-------------------|--------------------|
-| Universal Robots UR3e/UR5e | << Descripción >> | << Observaciones >>|
-| << Nombre >> | << Descripción >> | << Observaciones >>|
+| Universal Robots UR3e/UR5e | Pinzas, vacío, EOAT para atornillado | Power limiting, speed/separation|
+| ABB YuMi (dual-arm) | << Descripción >> | << Observaciones >>|
 | << Nombre >> | << Descripción >> | << Observaciones >>|
