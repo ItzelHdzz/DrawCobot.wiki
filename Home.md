@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ce511f71-4fc3-43fc-870f-a10c04edaf0e" width="200">
+  <img src="https://github.com/user-attachments/assets/188e9abb-a98b-4281-b561-984342c10c8d" width="450">
 </p>
 
 ## Reporte del módulo 1
