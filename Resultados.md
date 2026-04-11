@@ -123,6 +123,12 @@ La imagen fue separada en tres capas independientes, cada una correspondiente a 
 <p align="center">
   <b>Figura 5.</b> Trayectoria correspondiente al primer color, verde.
 </p>
+<p align="center">
+  <a href="https://github.com/ItzelHdzz/DrawCobot/blob/e85867fba7b07b150ab5dec199bc46250db2f749/si_0001.ngc">
+    <img src="https://img.shields.io/badge/Archivo.ngc-blue?style=for-the-badge">
+  </a>
+</p>
+
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2e76cd8b-39f8-4429-a955-af55aeff90f8" width="350">
@@ -130,12 +136,23 @@ La imagen fue separada en tres capas independientes, cada una correspondiente a 
 <p align="center">
   <b>Figura 6.</b> Trayectoria correspondiente al segundo color, rojo.
 </p>
+<p align="center">
+  <a href="https://github.com/ItzelHdzz/DrawCobot/blob/e85867fba7b07b150ab5dec199bc46250db2f749/si_0002.ngc">
+    <img src="https://img.shields.io/badge/Archivo.ngc-blue?style=for-the-badge">
+  </a>
+</p>
+
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/a911dd51-dc1e-4f9a-bd45-e7a91b0c8afd" width="350">
 </p>
 <p align="center">
   <b>Figura 7.</b> Trayectoria correspondiente al tercer color, negro.
+</p>
+<p align="center">
+  <a href="https://github.com/ItzelHdzz/DrawCobot/blob/e85867fba7b07b150ab5dec199bc46250db2f749/si_0003.ngc">
+    <img src="https://img.shields.io/badge/Archivo.ngc-blue?style=for-the-badge">
+  </a>
 </p>
 
 ---
@@ -165,6 +182,16 @@ El resultado final muestra un dibujo compuesto por tres colores, donde cada tray
 </p>
 
 
+Para esta actividad se cuenta con un video de evidencia, con velocidad acelerada.
+
+<p align="center">
+  <b>Video 1.</b> Ejecución del robot durante el dibujo.
+</p>
+<p align="center">
+  <a href="https://youtu.be/jYtdnJ1u5Bk">
+    <img src="https://img.shields.io/badge/Ver%20Video-YouTube-red?style=for-the-badge">
+  </a>
+</p>
 
 ---
 
@@ -172,8 +199,6 @@ El resultado final muestra un dibujo compuesto por tres colores, donde cada tray
 
 Los resultados obtenidos demuestran que el robot Lite 6 es capaz de reproducir trayectorias complejas con buena precisión utilizando código G.
 
-Se observó que factores como la calibración de la altura, el escalado de las trayectorias y la correcta definición del sistema de referencia influyen directamente en la calidad del dibujo.
-
-Asimismo, la implementación de múltiples archivos `.ngc` permitió generar dibujos multicapa, ampliando las capacidades del sistema para aplicaciones más complejas.
+Se observó que factores como la calibración de la altura, el escalado de las trayectorias y la correcta definición del sistema de referencia influyen directamente en la calidad del dibujo. La implementación de múltiples archivos `.ngc` permitió generar dibujos multicapa, ampliando las capacidades del sistema para aplicaciones más complejas.
 
 En general, el desempeño del robot fue satisfactorio, logrando reproducir las imágenes con buena fidelidad respecto a las trayectorias generadas.
