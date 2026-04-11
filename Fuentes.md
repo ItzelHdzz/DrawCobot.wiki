@@ -1,4 +1,3 @@
-de los deseos
-sd
-
-sd
+* Intelo, M., & Sharma, R. (2025, 1 septiembre). Self-Reconfigurable Robots Market Research Report 2033. Market Intelo. https://marketintelo.com/report/self-reconfigurable-robots-market
+* Mercado de robots educativos reconfigurables 2026-2035 | Crecimiento a CAGR 29,74%. (s. f.). https://www.businessresearchinsights.com/es/market-reports/reconfigurable-educational-robots-market-107518
+* Dugan, B. (2026, 19 febrero). Four Types of Collaborative Robot Operations | FANUC CRX Cobots. CRX Collaborative Robot. https://crx.fanucamerica.com/articles/the-four-types-of-collaborative-robot-operation
