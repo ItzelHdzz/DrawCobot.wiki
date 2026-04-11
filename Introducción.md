@@ -25,4 +25,7 @@ Existen cuatro modos principales:
 |------------- |-------------------|--------------------|--------------------|
 |Universal Robots UR3e/UR5e |Pinzas, vacío, EOAT para atornillado	| $23,000-$45,000	|Power limiting, speed/separation|
 |ABB YuMi (dual-arm)	| Pinzas finas, visión para ensamble pequeño|    $50,000+	|Force limiting, hand guiding|
-|Franka Emika Panda	| Grippers, torque sensors	| ~$30,000	| Power/force limiting, collaborative |
+| UFactory Lite 6 | Porta lápiz, gripper ligero | ~$8,000 USD | Teaching, control por API |
+
+_Costo aproximado:_
+El costo de los robots reconfigurables varía dependiendo de su complejidad y número de módulos, oscilando entre **$10,000 y $100,000 USD**, especialmente en aplicaciones industriales y de investigación.
