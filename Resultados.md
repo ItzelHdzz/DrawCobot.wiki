@@ -1,6 +1,7 @@
 # Dibujo con un color 
 
-En la primera parte de la actividad se selecciona una imagen para que el robot pueda reproducirla mediante un dibujo, como se observa en la Figura 2.
+En la primera parte de la actividad se selecciona una imagen para que el robot pueda reproducirla mediante un dibujo, como se observa en la Figura 1.
+
 <!-- Figura 3 -->
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ec3b41cb-f2be-48f7-9e84-f0647ddc202d" width="350">
@@ -9,6 +10,11 @@ En la primera parte de la actividad se selecciona una imagen para que el robot p
 ### Generación de la trayectoria 
 
 Para la generación de la trayectoria se utiliza _Inkscape_. A la imagen seleccionada se le aplica una detección de bordes, como se muestra en la Figura 3. Posteriormente, se añaden los puntos de orientación necesarios para definir el recorrido del robot. Finalmente, se genera el archivo en formato `.ngc`, el cual contiene la trayectoria en código G.
+
+
+Una vez obtenido el archivo `.ngc`, este se ejecuta en el robot Lite 6. El robot interpreta las coordenadas X y Y del archivo y las transforma en movimientos reales en el plano de trabajo. Para asegurar un trazo adecuado, se realiza una calibración manual de la altura del lápiz mediante el teclado, ajustando la variable `altura` hasta que el marcador haga contacto correcto con la superficie.
+
+Durante la ejecución, el robot sigue la trayectoria punto por punto, generando el dibujo de manera continua. El resultado final se muestra en la Figura 4, donde se observa que el robot logra reproducir la imagen original con buena precisión.
 
 <!-- Figura 3 -->
 <p align="center">
@@ -24,7 +30,9 @@ Para la generación de la trayectoria se utiliza _Inkscape_. A la imagen selecci
 
 # Dibujo con tres colores 
 
-Se escogió una imagen con 3 colores 
+Para la generación de dibujos con tres colores, se dividió la imagen en tres trayectorias independientes, donde cada una fue exportada como un archivo `.ngc` diferente, los cuales se ejecutan de manera secuencial. Entre cada ejecución, se realiza un cambio manual de plumon.
+
+El código permite introducir el nombre de cada archivo y recalibrar la altura antes de dibujar, garantizando la correcta presión del lápiz en cada color.
 
 <!-- Figura 5 -->
 <p align="center">
