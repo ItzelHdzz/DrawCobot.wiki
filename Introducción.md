@@ -21,8 +21,8 @@ Existen cuatro modos principales:
 
 **Ejemplos de cobots:**
 
-|    Modelo    | Herramientas      | Modos de operación |
-|------------- |-------------------|--------------------|
-| Universal Robots UR3e/UR5e | Pinzas, vacío, EOAT para atornillado | Power limiting, speed/separation|
-| ABB YuMi (dual-arm) | << Descripción >> | << Observaciones >>|
-| << Nombre >> | << Descripción >> | << Observaciones >>|
+|Modelo	|Herramientas	|Precio Aproximado (USD 2026)|	Modos de Operación|
+|------------- |-------------------|--------------------|--------------------|
+|Universal Robots UR3e/UR5e |Pinzas, vacío, EOAT para atornillado	| $23,000-$45,000	|Power limiting, speed/separation|
+|ABB YuMi (dual-arm)	| Pinzas finas, visión para ensamble pequeño|    $50,000+	|Force limiting, hand guiding|
+|Franka Emika Panda	| Grippers, torque sensors	| ~$30,000	| Power/force limiting, collaborative |
