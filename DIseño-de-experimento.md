@@ -29,7 +29,6 @@ Durante el desarrollo del experimento se presentaron diversos problemas, como:
 
 - Desnivel en la superficie de trabajo, lo que provocaba variaciones en la altura del lápiz.
 - Riesgo de colisión debido al tamaño de las trayectorias.
-- Diferencias entre archivos `.ngc` en cuanto a dimensiones.
 
 Para solucionarlos, se implementaron:
 
