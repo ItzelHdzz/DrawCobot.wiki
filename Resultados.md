@@ -88,13 +88,14 @@ El robot sigue la trayectoria punto por punto, generando el dibujo de manera con
 </p>
 
 Para esta actividad se cuenta con un video de evidencia, con velocidad acelerada.
-<p align="center">
-  <a href="https://youtu.be/Xt71Rj8yJAU">
-    <img src="https://img.youtube.com/vi/TU_VIDEO_ID/0.jpg" width="400">
-  </a>
-</p>
+
 <p align="center">
   <b>Video 1.</b> Ejecución del robot durante el dibujo.
+</p>
+<p align="center">
+  <a href="https://youtu.be/Xt71Rj8yJAU">
+    <img src="https://img.shields.io/badge/Ver%20Video-YouTube-red?style=for-the-badge">
+  </a>
 </p>
 
 ---
@@ -162,6 +163,8 @@ El resultado final muestra un dibujo compuesto por tres colores, donde cada tray
 <p align="center">
   <b>Figura 8.</b> Resultado final del dibujo utilizando tres colores.
 </p>
+
+
 
 ---
 
